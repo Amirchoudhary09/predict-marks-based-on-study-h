@@ -1,0 +1,23 @@
+from sklearn.linear_model import LogisticRegression
+import numpy as np
+
+# Data
+x = np.array([[1], [2], [3], [4], [5]])
+y = [0,0,1,1,1]
+
+# Model
+model = LogisticRegression()
+model.fit(x, y)
+
+# Input
+hours = float(input("Enter your study hours: "))
+
+# Prediction
+predicted_marks = model.predict([[hours]])[0];
+
+# Output
+# print(f"Based on your {hours} study hours, the predicted your paas {predicted_marks}")
+if(predicted_marks==1):
+    print("your are pass")
+else:
+    print("you are not pass")
